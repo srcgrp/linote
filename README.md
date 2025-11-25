@@ -55,6 +55,14 @@ The primary purpose of Linote is to provide a straightforward and efficient tool
 *   **Filtering Notes:** Use the "Categories" and "Labels" buttons in the left panel to switch between filtering options. Select a category or label from the respective list to filter your notes.
 *   **Sticky Notes:** Select a note and click the "Make Sticky" button to display it in a separate, always-on-top window.
 
+## Todo
+
+*   Improve UX forms
+*   Add night and light mode
+*   MCP integration
+*   Add LLM to enhance note details
+*   Add global search in texts and categories and labels
+
 ## Contributing
 
 Contributions are welcome! If you find a bug or have a feature request, please open an issue. If you'd like to contribute code, please fork the repository and submit a pull request.
